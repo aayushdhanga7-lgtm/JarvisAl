@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Monochrome voice-first AI assistant with live audio, offline wake word, coding workspace, prompt studio, encrypted history, and authorized phone control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

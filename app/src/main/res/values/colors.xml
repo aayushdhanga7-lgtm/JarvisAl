@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jarvis_black">#FF000000</color>
+    <color name="jarvis_white">#FFFFFFFF</color>
+    <color name="jarvis_gray_900">#FF0E0E0E</color>
+    <color name="jarvis_gray_700">#FF2A2A2A</color>
+    <color name="jarvis_gray_400">#FF9E9E9E</color>
+    <color name="jarvis_gray_200">#FFD4D4D4</color>
+</resources>
